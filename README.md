@@ -1,0 +1,1 @@
+# Nyroshop1.0
